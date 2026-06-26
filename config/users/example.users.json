@@ -1,0 +1,14 @@
+{
+    "admin": {
+        "password": "changeme",
+        "role": "admin"
+    },
+    "manager": {
+        "password": "changeme",
+        "role": "manager"
+    },
+    "viewer": {
+        "password": "changeme",
+        "role": "viewer"
+    }
+}

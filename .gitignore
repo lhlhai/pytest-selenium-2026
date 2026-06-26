@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+reports/
+.env
+*.egg-info/
+dist/
+.uv/
+
+# User credential files — chỉ giữ example
+config/users/*_users.json
+!config/users/example_users.json

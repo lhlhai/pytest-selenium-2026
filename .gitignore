@@ -1,13 +1,27 @@
-.venv/
-__pycache__/
+```
+# Compiled and build artifacts
 *.pyc
-.pytest_cache/
-reports/
-.env
-*.egg-info/
-dist/
-.uv/
+__pycache__/
 
-# User credential files — chỉ giữ example
-config/users/*_users.json
-!config/users/example_users.json
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Original rules preserved
+*.log
+```
